@@ -5,7 +5,7 @@ Clinic Scheduler – Getting Started
 - `app.py` – A friendly Streamlit dashboard that lets you visualize your schedule with a Gantt-like chart.
 - `TECH_WRITEUP.md` – A concise 2–3 page technical write-up explaining how everything works.
 
-# How to Get Set Up
+# How to Set Up
 First, you’ll need to install the necessary packages. Just run this command in your terminal:
 
 ```bash
